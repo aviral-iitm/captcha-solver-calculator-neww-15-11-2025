@@ -1,0 +1,1 @@
+# captcha-solver-calculator-neww-15-11-2025
